@@ -161,10 +161,10 @@ footer{background:var(--g);color:#fff;text-align:center;padding:26px 20px;font-s
 .intro{text-align:center}
 .intro p+p{margin-top:12px}
 .s7{list-style:none;display:grid;gap:20px;margin-top:20px}
-.s7>li{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(35,114,71,.08);padding:30px 34px;display:grid;grid-template-columns:200px 1fr;gap:30px;align-items:start}
+.s7>li{background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(35,114,71,.08);padding:30px 34px;display:grid;grid-template-columns:236px 1fr;gap:30px;align-items:start}
 .s7 .no{text-align:center;border-right:2px solid var(--lg);padding-right:24px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
 .s7 .no i{font:700 44px/1.1 Lato,'Noto Sans JP',sans-serif;color:var(--o)}
-.s7 .no span{font-weight:700;color:var(--g);font-size:18px;line-height:1.5}
+.s7 .no span{font-weight:700;color:var(--o);font-size:28px;line-height:1.35;word-break:keep-all}
 .s7 h3{color:var(--g);font-size:23px;line-height:1.5;margin-bottom:8px}
 .s7 p+p{margin-top:8px}
 .s7 .vid{display:grid;grid-template-columns:1fr 150px;gap:24px;align-items:center}
@@ -184,19 +184,23 @@ footer{background:var(--g);color:#fff;text-align:center;padding:26px 20px;font-s
 .rw li b{color:var(--o)}
 .ks .end .bai{color:var(--y);font-size:32px;line-height:1.5;margin:10px 0}
 .bai span{white-space:nowrap}
-.ks h2 br.sp,.ks .camp br.sp{display:none}
+.ks h2 br.sp,.ks .camp br.sp,.ks .strong br.sp{display:none}
+.ks .center .strong{word-break:keep-all}
 .ks .camp{color:var(--o);font-weight:700;font-size:22px;margin-top:14px}
 .ks .was{font-size:18px;margin-top:4px}
 .fees{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:880px;margin:20px auto 0}
 .fees .price{margin:0;max-width:none}
 .fees .pn{display:inline-block;background:var(--g);color:#fff;font-weight:700;font-size:17px;line-height:1.4;border-radius:999px;padding:6px 24px;margin-bottom:10px}
 .fees .price .cb{margin-bottom:0}
-@media(max-width:840px){.ks h2 br.sp,.ks .camp br.sp{display:inline}.fees{grid-template-columns:1fr;gap:14px}.rw section{padding:14px}.ks .end .bai{font-size:24px}.ks .camp{font-size:19px}}
+.fees .cb b{color:#e00000;font-size:1.35em}
+.stp{list-style:none}.stp li{background:#fff;border-radius:8px;padding:8px 14px;margin-top:6px;display:block}.rw .stp li b{display:block;color:var(--g)}.stp span{display:block}
+.s7 .rw+p{margin-top:16px}
+@media(max-width:840px){.ks h2 br.sp,.ks .camp br.sp,.ks .strong br.sp{display:inline}.fees{grid-template-columns:1fr;gap:14px}.rw section{padding:14px}.ks .end .bai{font-size:24px}.ks .camp{font-size:19px}}
 .end{text-align:center}
 .end .three{display:flex;justify-content:center;gap:14px;list-style:none;margin:6px 0 22px;flex-wrap:wrap}
 .end .three li{background:var(--g);color:#fff;font-weight:700;border-radius:999px;padding:8px 28px}
 .center{text-align:center}
-@media(max-width:840px){.ks .hero{padding:36px 0 44px}.hero h1{font-size:28px}.hero br.sp{display:inline}.hero .copy{font-size:20px}.hero .call{font-size:15px;padding:4px 20px}.hero .btn{min-width:0;font-size:17px;padding:17px 20px}.s7>li{grid-template-columns:1fr;padding:22px 18px;gap:14px}.s7 .no{border-right:0;border-bottom:2px solid var(--lg);padding:0 0 10px;flex-direction:row;align-items:center;gap:12px}.s7 .no i{font-size:32px}.s7 h3{font-size:19px}.s7 .vid{grid-template-columns:1fr}.s7 .vid img{margin:0 auto}}
+@media(max-width:840px){.ks .hero{padding:36px 0 44px}.hero h1{font-size:28px}.hero br.sp{display:inline}.hero .copy{font-size:20px}.hero .call{font-size:15px;padding:4px 20px}.hero .btn{min-width:0;font-size:17px;padding:17px 20px}.s7>li{grid-template-columns:1fr;padding:22px 18px;gap:14px}.s7 .no{border-right:0;border-bottom:2px solid var(--lg);padding:0 0 10px;flex-direction:row;align-items:center;gap:12px}.s7 .no i{font-size:36px}.s7 .no span{font-size:25px}.s7 h3{font-size:19px}.s7 .vid{grid-template-columns:1fr}.s7 .vid img{margin:0 auto}}
 
 .k3{text-align:center}
 .k3 .ic{width:46px;height:46px;flex:none}
@@ -298,7 +302,7 @@ footer{background:var(--g);color:#fff;text-align:center;padding:26px 20px;font-s
 <section class="h2v"><div class="wrap"><div class="ttl"><p class="call">全国の小中高生、集まれ！</p>
 <h1 class="mincho">最高オンライン自習室で<br class="sp">今日から<em><span>勉強時間</span><span>倍増計画！</span></em></h1>
 <p class="copy mincho">やり方が変われば、結果が変わる。</p></div>
-<div class="entry"><p class="start">2027年2月1日スタート</p><a class="btn" href="#form">申し込む <span>→</span></a><div class="metibox"><span class="mlogo"><img src="../../img/6ee5c45a64.png" alt="経済産業省"><i>教育プログラム採択事業</i></span><p class="meti">最高オンライン自習室は、<wbr>経済産業省の教育プログラムに採択された<wbr>「Herazika」を使用しています</p></div></div></div></section>
+<div class="entry"><p class="start">2027年2月2日スタート</p><a class="btn" href="#form">申し込む <span>→</span></a><div class="metibox"><span class="mlogo"><img src="../../img/6ee5c45a64.png" alt="経済産業省"><i>教育プログラム採択事業</i></span><p class="meti">最高オンライン自習室は、<wbr>経済産業省の教育プログラムに採択された<wbr>「Herazika」を使用しています</p></div></div></div></section>
 
 <section class="k3 lead2"><div class="body"><div class="in">
 <p class="notjust">ただ勉強するだけの自習室ではありません。</p>
@@ -312,10 +316,10 @@ footer{background:var(--g);color:#fff;text-align:center;padding:26px 20px;font-s
 <p>（例）</p><ul><li><span>10時間勉強で500POINT。</span><b>500円のクオカードをゲット</b></li>
 <li><span>50時間勉強で2500POINT。</span><b>2500円のクオカードをゲット</b></li>
 <li><span>100時間勉強すると5000POINT。</span><b>5000円のクオカードをゲット</b></li></ul>
-<p>さらに、個人戦や団体戦で優勝すると、賞状や商品がもらえます。</p></section>
+<p>さらに、個人戦や団体戦で優勝すると、賞状や商品をお渡しします。</p></section>
 <section><h4>チーム戦</h4><p>学年ごとにチームを結成</p><p>チームでの平均勉強時間を競います</p></section>
-<section><h4>費用</h4><p>費用は、月に1000円までは、塾の方からクオカードや図書カードをプレゼントいたします。月1000円のキャッシュバックです。</p>
-<p>月1000円を超えた場合には、ご家庭の方からご負担していただけますと幸いです。勿論、ご家庭の方針で額を決めていただいても構いません。</p></section></div></div></li><li><div class="no"><i>3</i><span>質問対応</span></div><div class="plans"><div class="plan2"><span class="pn">京大生つきプラン</span><h3>京大生が学習をサポート！</h3><p>わからない問題は、スマホで撮って送るだけ。</p><p>まずは、教育に特化した「教科書まるごとAI先生」が、ヒントと解き方をお届けします。</p><p>それでもわからないときは、京大生がオンラインで直接教えます。</p><p>わからない問題を、そのままにしない！</p></div><div class="plan2"><span class="pn">AI先生プラン</span><h3>教科書まるごとAI先生が<wbr>学習をサポート！</h3><p>わからない問題は、スマホで撮って送るだけ。</p><p>ほかのAIとは違う、教育に特化したAIが対応します。</p><p>すぐに答えは教えません。まずはヒントだけ。自分で考える時間をとってから、答えと解き方をお届けします。</p><p class="nt">※ 小中高の教科書と国の学習指導要領に加え、47都道府県の入試問題と大量の参考書を偏差値別に学習し尽くした専用AI</p></div></div></li><li><div class="no"><i>4</i><span>チェックテスト</span></div><div><h3>毎日、<wbr>プロ作成の<wbr>オリジナルテスト！</h3><p>模試作成専門のプロが、一人ひとりの弱点に合わせて問題を作成します。</p><p>毎日のチェックテストで理解度を確認し、苦手を見つけ、学力の定着につなげます。</p></div></li><li><div class="no"><i>5</i><span>学習面談</span></div><div><h3>週1回の面談で、<wbr>次の一手を決める！</h3><p>成績アップの鍵は、振り返りと計画にあります。</p><p>1週間の学習を振り返り、できたことと課題を明確にします。そして、一人ひとりに合わせて次週の学習計画を立てます。</p><p><b>計画を立てるだけで終わらせない。実行と振り返りを繰り返します！</b></p></div></li><li><div class="no"><i>6</i><span>毎日の学習報告</span></div><div><h3>勉強の様子も<wbr>テスト結果も<wbr>保護者様へ共有！</h3><div class="vid"><div><p>毎日の学習の様子を動画で確認できます。</p><p>さらに、チェックテストの結果や講評もお届けします。</p><p>お子様がどのように頑張り、何を理解し、どこに課題があるのか。日々の成長を保護者様にも見ていただけます。</p></div><img src="../../img/9525804cda.gif" alt="自習の動画が届く様子"></div></div></li><li><div class="no"><i>7</i><span>月1回の保護者面談</span></div><div><h3>お子様の成長と課題を徹底共有！</h3><p>1か月間の変化を保護者様と共有します。</p><p>目標に対する達成度、お子様の成長、そして今後の課題まで、良い点も改善すべき点も包み隠さずお伝えします。</p><p><b>生徒・保護者様・私たちが、同じ目標に向かって進みます！</b></p></div></li></ol></div></section>
+<section><h4>費用</h4><p>費用は、月に1000円までは、塾の方からクオカードなどをプレゼントいたします。</p>
+<p>月1000円を超えた場合には、各ご家庭と相談し決めていきます。</p></section></div></div></li><li><div class="no"><i>3</i><span>質問対応</span></div><div class="plans"><div class="plan2"><span class="pn">AI先生プラン</span><h3>教科書まるごとAI先生が<wbr>学習をサポート！</h3><p>わからない問題は、スマホで撮って送るだけ。</p><p>ほかのAIとは違う、教育に特化したAIが対応します。</p><p>すぐに答えは教えません。まずはヒントだけ。自分で考える時間をとってから、答えと解き方をお届けします。</p><p class="nt">※ 小中高の教科書と国の学習指導要領に加え、47都道府県の入試問題と大量の参考書を偏差値別に学習し尽くした専用AI</p></div><div class="plan2"><span class="pn">京大生つきプラン</span><h3>京大生が学習をサポート！</h3><p>わからない問題は、スマホで撮って送るだけ。</p><p>まずは、教育に特化した「教科書まるごとAI先生」が、ヒントと解き方をお届けします。</p><p>それでもわからないときは、京大生がオンラインで直接教えます。</p><p>わからない問題を、そのままにしない！</p></div></div></li><li><div class="no"><i>4</i><span>チェックテスト</span></div><div><h3>毎日、<wbr>プロ作成の<wbr>オリジナルテスト！</h3><p>模試作成のプロが、一人ひとりの弱点や理解度に合わせた専用の問題を作成します。1日10題、年間3,650題！</p><p>毎日のチェックテストで理解度を確認し、満点を取るまで再テストを実施。できるまで徹底的に取り組むことで、確かな学力の定着につなげます。</p><div class="rw"><section><h4>チェックテストの実施手順</h4><ol class="stp"><li><b>① 学習内容を送信</b><span>生徒が学習した内容を写真に撮り、塾に送信します。</span></li><li><b>② チェックテストを作成し送信</b><span>送られた学習内容をもとに塾で問題を作成し、当日または翌日にテストを送信します。</span></li><li><b>③ テストを実施・提出</b><span>テストが届いたらすぐに取り組み、解答を塾に送信します。</span></li><li><b>④ 採点・結果報告</b><span>塾で採点し、結果を生徒に返信。保護者にも結果を共有します。</span></li><li><b>⑤ 満点合格まで再チャレンジ！</b><span>満点に届かなかった場合は、再度テストを実施します。満点を取るまで繰り返し、確実な定着を目指します。</span></li></ol></section></div><p><b>「勉強した」で終わらせない。「できる」まで徹底確認！</b></p></div></li><li><div class="no"><i>5</i><span>学習面談</span></div><div><h3>週1回の面談で、<wbr>次の一手を決める！</h3><p>成績アップの鍵は、振り返りと計画にあります。</p><p>1週間の学習を振り返り、できたことと課題を明確にします。そして、一人ひとりに合わせて次週の学習計画を立てます。</p><p><b>計画を立てるだけで終わらせない。実行と振り返りを繰り返します！</b></p></div></li><li><div class="no"><i>6</i><span>毎日の<wbr>学習報告</span></div><div><h3>勉強の様子も<wbr>テスト結果も<wbr>保護者様へ共有！</h3><div class="vid"><div><p>毎日の学習の様子を動画で確認できます。</p><p>さらに、チェックテストの結果や講評もお届けします。</p><p>お子様がどのように頑張り、何を理解し、どこに課題があるのか。日々の成長を保護者様にも見ていただけます。</p></div><img src="../../img/9525804cda.gif" alt="自習の動画が届く様子"></div></div></li><li><div class="no"><i>7</i><span>月1回の<wbr>保護者面談</span></div><div><h3>お子様の成長と課題を徹底共有！</h3><p>1か月間の変化を保護者様と共有します。</p><p>目標に対する達成度、お子様の成長、そして今後の課題まで、良い点も改善すべき点も包み隠さずお伝えします。</p><p><b>生徒・保護者様・私たちが、同じ目標に向かって進みます！</b></p></div></li></ol></div></section>
 
 <section class="sec end"><div class="in"><h2 class="mincho">勉強を「やりなさい」から<br><em>「自分からやる」</em>へ。</h2>
 <ul class="three"><li>勉強時間を徹底管理！</li><li>頑張る仲間と競い合う！</li><li>報酬型でやる気アップ！</li></ul>
@@ -324,9 +328,9 @@ footer{background:var(--g);color:#fff;text-align:center;padding:26px 20px;font-s
 <p class="strong">全国の仲間と一緒に、<wbr>新しい自分に挑戦しよう！</p></div></section>
 
 <section class="sec pr center"><div class="in"><h2 class="mincho">最高オンライン自習室　<br class="sp">料金</h2>
-<p class="strong">1～7すべてフルパック</p>
-<p class="camp">開校キャンペーン<br class="sp">【モニター生限定10名】</p><p class="was">通常19,800円（税込）</p>
-<div class="fees"><div class="price"><span class="pn">京大生つきプラン</span><strong>10,999<small>円（税込）／月</small></strong><p class="cb">1,000円キャッシュバックで、<br>実質9,999円で受けられます</p></div><div class="price"><span class="pn">AI先生プラン</span><strong>8,999<small>円（税込）／月</small></strong><p class="cb">1,000円キャッシュバックで、<br>実質7,999円で受けられます</p></div></div></div></section>
+<p class="strong">上記の1～7　<br class="sp">質問も、<wbr>面談も、<wbr>テスト作成も、<wbr>すべてフルパック</p>
+<p class="camp">開校キャンペーン<br class="sp">【1期生　限定10名】</p><p class="was">通常22,000円（税込）</p>
+<div class="fees"><div class="price"><span class="pn">AI先生プラン</span><strong>8,800<small>円（税込）／月</small></strong><p class="cb">1,000円キャッシュバックで、<br><b>実質7,800円</b>で受けられます</p></div><div class="price"><span class="pn">京大生つきプラン</span><strong>10,800<small>円（税込）／月</small></strong><p class="cb">1,000円キャッシュバックで、<br><b>実質9,800円</b>で受けられます</p></div></div></div></section>
 
 <section class="sec fm" id="form"><div class="in"><h2 class="mincho">お申し込み</h2>
 <form onsubmit="return false"><label><span>お子様のお名前<em class="q">必須</em></span><input type="text" name="name" required></label><label><span>お子様のお名前（ふりがな）<em class="q">必須</em></span><input type="text" name="kana" required></label><label><span>学年<em class="q">必須</em></span><select name="grade" required><option value="">選んでください</option><option>小1</option><option>小2</option><option>小3</option><option>小4</option><option>小5</option><option>小6</option><option>中1</option><option>中2</option><option>中3</option><option>高1</option><option>高2</option><option>高3</option><option>既卒</option></select></label><label><span>学校名<em class="q">必須</em></span><input type="text" name="school" required></label><label><span>志望校<em class="n">任意</em></span><input type="text" name="target" ></label><label><span>保護者様のお名前<em class="q">必須</em></span><input type="text" name="parent" required></label><label><span>メールアドレス<em class="q">必須</em></span><input type="email" name="email" required></label><label><span>電話番号<em class="q">必須</em></span><input type="tel" name="tel" required></label><label><span>ご質問<em class="n">任意</em></span><textarea rows="4" name="msg"></textarea></label><button class="btn">申し込む <span>→</span></button></form></div></section>
